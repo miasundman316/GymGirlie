@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		0A2625D42F94834300D10069 /* SpotifyiOS in Frameworks */ = {isa = PBXBuildFile; productRef = 0A2625D32F94834300D10069 /* SpotifyiOS */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		0A2625A82F947AE100D10069 /* GymGirlie.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GymGirlie.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +27,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0A2625D42F94834300D10069 /* SpotifyiOS in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +70,7 @@
 			);
 			name = GymGirlie;
 			packageProductDependencies = (
+				0A2625D32F94834300D10069 /* SpotifyiOS */,
 			);
 			productName = GymGirlie;
 			productReference = 0A2625A82F947AE100D10069 /* GymGirlie.app */;
@@ -94,6 +100,9 @@
 			);
 			mainGroup = 0A26259F2F947AE100D10069;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				0A2625D22F94834300D10069 /* XCLocalSwiftPackageReference "ios-sdk-5.0.1" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 0A2625A92F947AE100D10069 /* Products */;
 			projectDirPath = "";
@@ -328,6 +337,20 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		0A2625D22F94834300D10069 /* XCLocalSwiftPackageReference "ios-sdk-5.0.1" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "ios-sdk-5.0.1";
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0A2625D32F94834300D10069 /* SpotifyiOS */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SpotifyiOS;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 0A2625A02F947AE100D10069 /* Project object */;
 }
